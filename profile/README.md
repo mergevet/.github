@@ -41,6 +41,10 @@ Pro and Team are currently waitlist plans. See [mergevet.com](https://mergevet.c
 
 Questions? [hello@mergevet.com](mailto:hello@mergevet.com)
 
+## Connect
+
+[X](https://x.com/mergevet) · [Instagram](https://www.instagram.com/mergevet/) · [Threads](https://www.threads.com/@mergevet) · [LinkedIn](https://www.linkedin.com/company/mergevet/)
+
 ---
 
 <div align="center">
